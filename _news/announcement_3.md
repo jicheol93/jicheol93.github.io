@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-📜 A paper on [exocentric-to-egocentric video generation](https://suhwan-cho.github.io/LEGO/) is accepted to ICLR 2027.
+📜 A paper on exocentric-to-egocentric video generation is accepted to ICLR 2027.

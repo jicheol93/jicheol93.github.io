@@ -193,7 +193,7 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}{% if entry.presentation %} <strong class="text-danger">({{ entry.presentation | escape }})</strong>{% endif %}
+      {{ periodical | strip }}{% if entry.presentation %} <strong>({{ entry.presentation | escape }})</strong>{% endif %}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}

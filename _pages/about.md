@@ -28,21 +28,70 @@ I received my Ph.D. from POSTECH. My research spans cross-modal retrieval, visio
 .news {
   margin-bottom: 20px !important;
 }
-.profile.float-right {
-  width: 170px !important;
-  margin-top: -25px !important;
-  margin-left: 20px;
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  grid-template-areas: "bio photo";
+  align-items: end;
+  gap: 24px;
+  max-width: 650px;
+  margin-bottom: 28px;
 }
 
-.profile img {
+.about-intro-photo-left {
+  grid-template-columns: 170px minmax(0, 1fr);
+  grid-template-areas: "photo bio";
+}
+
+.about-intro-no-photo {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "bio";
+}
+
+.about-intro-text {
+  grid-area: bio;
+  min-width: 0;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.about-intro-text p:last-of-type {
+  margin-bottom: 0;
+}
+
+.about-intro .profile {
+  grid-area: photo;
   width: 100% !important;
-  max-width: 170px !important;
+  max-width: 170px;
+  margin: 0 !important;
+  float: none !important;
+}
+
+.about-intro .profile figure {
+  margin: 0;
+}
+
+.about-intro .profile img {
+  display: block;
+  width: 100% !important;
   height: auto !important;
 }
 
-@media (max-width: 576px) {
-  .profile.float-right {
-    margin-top: 0 !important;
+@media (max-width: 575px) {
+  .about-intro,
+  .about-intro-photo-left {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "bio";
+    gap: 18px;
+    max-width: 100%;
+  }
+
+  .about-intro-no-photo {
+    grid-template-areas: "bio";
+  }
+
+  .about-intro .profile {
+    justify-self: center;
   }
 }
 </style>

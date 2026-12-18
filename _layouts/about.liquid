@@ -15,8 +15,9 @@ layout: default
   </header>
 
   <article>
+    <div class="about-intro{% unless page.profile %} about-intro-no-photo{% endunless %}{% if page.profile.align == 'left' %} about-intro-photo-left{% endif %}">
     {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+      <div class="profile">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
@@ -38,7 +39,8 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+      <div class="about-intro-text">{{ content }}</div>
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}

@@ -30,16 +30,16 @@ I received my Ph.D. from POSTECH. My research spans cross-modal retrieval, visio
 }
 .about-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 170px;
+  grid-template-columns: minmax(0, 1fr) 145px;
   grid-template-areas: "bio photo";
-  align-items: end;
-  gap: 24px;
-  max-width: 650px;
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+  max-width: 700px;
   margin-bottom: 28px;
 }
 
 .about-intro-photo-left {
-  grid-template-columns: 170px minmax(0, 1fr);
+  grid-template-columns: 145px minmax(0, 1fr);
   grid-template-areas: "photo bio";
 }
 
@@ -62,7 +62,7 @@ I received my Ph.D. from POSTECH. My research spans cross-modal retrieval, visio
 .about-intro .profile {
   grid-area: photo;
   width: 100% !important;
-  max-width: 170px;
+  max-width: 145px;
   margin: 0 !important;
   float: none !important;
 }
